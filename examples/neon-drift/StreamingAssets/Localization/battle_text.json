@@ -1,0 +1,10 @@
+{
+  "battle.intro": "Enemy ships on radar.",
+  "battle.win": "Sector clear. Nicely drifted.",
+  "battle.lose": "Engine's dead. Call the tow truck.",
+  "battle.nitro_empty": "Nitro empty!",
+  "battle.checkpoint": "Checkpoint reached. Keep the combo alive.",
+  "battle.rank_s": "S RANK — Untouchable!",
+  "battle.rank_a": "A RANK — Clean run.",
+  "battle.time_bonus": "Time bonus: +{0} credits"
+}

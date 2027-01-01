@@ -1,0 +1,17 @@
+﻿key,en,zh-CN
+menu.start,Start Engine,启动引擎
+menu.continue,Continue,继续游戏
+menu.garage,Garage,车库
+menu.settings,Settings,
+menu.quit,Quit,退出游戏
+hud.speed,SPEED,
+hud.nitro,Nitro,氮气
+hud.lap,Lap {0}/{1},第 {0}/{1} 圈
+hud.credits,Credits: {0},点数：{0}
+dialog.tutorial_01,"Use [W][A][S][D] to steer. Hold [Shift] to drift.",使用 [W][A][S][D] 控制方向，按住 [Shift] 漂移。
+dialog.tutorial_02,Your tires are shot. Pull into the garage before the next run.,
+dialog.tutorial_03,"Careful out there, rookie. The rain washed half the track away.",小心点，新人。大雨把一半的赛道都冲毁了。
+dialog.npc_mechanic,"I can tune the engine, but I can't promise she'll forgive you.",我可以帮你调校引擎，但可不敢保证她肯原谅你。
+dialog.npc_rival,You drift like a delivery truck. Try again when you find some nerve.,
+item.turbo_canister,Turbo Canister,涡轮增压罐
+item.turbo_canister.desc,A pressurised canister of nitrous oxide. One good squeeze is all you get.,

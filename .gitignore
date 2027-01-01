@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+release/
+release-build*/
+data/
+.tmp/
+_backup/
+.workbuddy/
+*.log
+.DS_Store
+Thumbs.db
