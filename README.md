@@ -3,6 +3,7 @@
 面向 **RPG 视觉小说（Ren'Py、RPG Maker MV / MZ）与 Unity 游戏** 的 Windows 桌面翻译软件：自动识别引擎与文本形态 → 提取游戏文本 → 多引擎批量翻译 → 逐条审校 → 校验并安全写回游戏文件；同时提供运行时「实时挂钩」，在游戏运行中核对译文并收集漏翻文本。
 
 - 技术栈：Electron 33 + React 18 + TypeScript + Vite；无边框深色桌面界面；所有数据保存在本机。
+- 源码仓库：<https://github.com/qazxsw143/youyi-game-translator>
 - 打包产物：`release/Youyi-1.0.4-portable.exe`（Windows x64 便携版，约 242 MB，双击即用，无需安装）。
 - 界面预览：`screenshots/` 目录（`npm run e2e` 自动生成的 25 张全流程截图）。
 - 1.0.4 更新：新增 **百度翻译 API**、**离线神经翻译** 两个引擎，并在「大模型 API」预设中加入 **LM Studio 本地**。
